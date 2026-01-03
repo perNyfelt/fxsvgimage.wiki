@@ -6,7 +6,7 @@ The fxsvgImage library allows to:
 Note that contrary to other existing libraries, this library has no external dependencies (including Batik).
 
 # SVG to JavaFX conversion usage
-Main Article: [SVG to JavaFX conversion Usage](https://fxsvgimage.sourceforge.io/articles/article_usage.html)
+Main Article: [SVG to JavaFX conversion Usage](usage)
 
 The most simple way to use the library is just by calling one of the SVGLoader.load static methods. For example:
    SVGImage img = SVGLoader.load(<my SVG file>);
