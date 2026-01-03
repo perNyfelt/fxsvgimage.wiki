@@ -20,7 +20,7 @@ You use the library by calling the SVGConverter.convert methods. For example:
    converter.convert(<my javaFX root>, <my SVG file>);
 
 # Distribution
-Main Article: [Distribution](https://fxsvgimage.sourceforge.io/articles/article_distrib.html)
+Main Article: [Distribution](Distribution)
 
 # SVG support
 Main Article: [SVG support](https://fxsvgimage.sourceforge.io/articles/article_support.html)
