@@ -40,7 +40,7 @@ This library supports:
 * The viewport on the SVG root. See also [SVG root support](https://fxsvgimage.sourceforge.io/articles/article_svg.html)
 
 # Built-in browser
-Main Article: [Browser](https://fxsvgimage.sourceforge.io/articles/article_browser.html)
+Main Article: [Browser](Browser)
 
 You can start the built-in browser by double-clicking on the fxsvgBrowser.jar jar file.
 
