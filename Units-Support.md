@@ -1,5 +1,3 @@
-# Units support
-
 The library support the following length and position [units](https://www.w3.org/TR/SVG11/coords.html) :
 * The px, pt, in, cm, mm, em, and ex units
 * The % unit
