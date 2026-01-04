@@ -27,6 +27,7 @@ All basic shapes are supported to construct the clips:
    </svg>
 ```
 Will have the following result:
+
 <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/b4bc61f1-eb45-4cc5-b2d8-731022c243bd" />
 
 ## Limitations
