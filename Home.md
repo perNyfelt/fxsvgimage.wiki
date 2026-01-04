@@ -26,7 +26,7 @@ Main Article: [Distribution](Distribution)
 Main Article: [SVG support](SVG-support)
 
 This library supports:
-* px, pt, cm, mm, on, and % units. See also [units support](UnitsSupport)
+* px, pt, cm, mm, on, and % units. See also [units support](Units-Support)
 * filters. See also [filters support](Filters-Support)
 * clip paths. See also [clipPath support](https://fxsvgimage.sourceforge.io/articles/article_clippath.html)
 * linear and radial gradients. See also [Gradients support](https://fxsvgimage.sourceforge.io/articles/article_gradients.html)
