@@ -30,7 +30,7 @@ This library supports:
 * filters. See also [filters support](Filters-Support)
 * clip paths. See also [clipPath support](clipPath-support)
 * linear and radial gradients. See also [Gradients support](Gradients-support)
-* the style element. See also [support for styles specified in the style element](https://fxsvgimage.sourceforge.io/articles/article_styling.html#support_for_styles_specified_in_the_style_element)
+* the style element. See also [support for styles specified in the style element](Svg-styling-support)
 * rect, circle, ellipse, path, polygon, polyline, line, image, text, tspan elements. See also [SVG shapes support](https://fxsvgimage.sourceforge.io/articles/article_shapes.html)
 * the symbol element. See also [symbol element support](https://fxsvgimage.sourceforge.io/articles/article_symbol.html)
 * the use element. See also [use element support](https://fxsvgimage.sourceforge.io/articles/article_use.html)
