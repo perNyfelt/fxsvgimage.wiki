@@ -2,7 +2,7 @@ Gradients can be defined in the defs element[[1]](https://fxsvgimage.sourceforge
 
 For example:
 ```xml
-   <linearGradient id="linearGradient4144"
+   <linearGradient id="linearGradient4144">
      <stop offset="5%" stop-color="#F60" />
      <stop offset="95%" stop-color="#FF6" />
    </linearGradient>
