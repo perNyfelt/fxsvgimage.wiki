@@ -1,5 +1,3 @@
-# Distribution
-
 ## SVG to JavaFX conversion usage
 The fxsvgImage.jar jar file contains the code to convert a svg file to a JavaFX Node tree.
 
