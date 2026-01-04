@@ -23,7 +23,7 @@ You use the library by calling the SVGConverter.convert methods. For example:
 Main Article: [Distribution](Distribution)
 
 # SVG support
-Main Article: [SVG support](SvgSupport)
+Main Article: [SVG support](SVG-support)
 
 This library supports:
 * px, pt, cm, mm, on, and % units. See also [units support](UnitsSupport)
