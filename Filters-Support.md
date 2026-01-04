@@ -1,4 +1,3 @@
-# Filters support
 The following [filters]()https://www.w3.org/TR/SVG11/filters.html are supported in the library:
 * feFlood: This filter primitive creates a rectangle filled with color and opacity values
 * feImage: This filter primitive refers to a graphic external to this filter element
