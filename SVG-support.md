@@ -1,5 +1,3 @@
-# SVG support
-
 This library supports:
 * px, pt, cm, mm, on, and % units. See also [units support](https://fxsvgimage.sourceforge.io/articles/article_units.html)
 * filters. See also [filters support](https://fxsvgimage.sourceforge.io/articles/article_filters.html)
