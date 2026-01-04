@@ -1,4 +1,3 @@
-# JavaFX to svg conversion usage
 You use the library by calling one of the convert methods of the [SVGConverter](https://fxsvgimage.sourceforge.io/javadoc/org/girod/javafx/svgimage/tosvg/SVGConverter.html) class.
 
 For example:
