@@ -13,7 +13,7 @@ The most simple way to use the library is just by calling one of the SVGLoader.l
 The SVGImage class is a JavaFX Group.
 
 # JavaFX to svg conversion usage
-Main Article: [JavaFX to svg conversion usage](ToSvgUsage)
+Main Article: [JavaFX to svg conversion usage](JavaFX to svg conversion usage)
 
 You use the library by calling the SVGConverter.convert methods. For example:
    SVGConverter converter = new SVGConverter();
