@@ -2,10 +2,10 @@ Gradients can be defined in the defs element[[1]](https://fxsvgimage.sourceforge
 
 For example:
 ```xml
-   <linearGradient id="linearGradient4144">
-     <stop offset="5%" stop-color="#F60" />
-     <stop offset="95%" stop-color="#FF6" />
-   </linearGradient>
+<linearGradient id="linearGradient4144">
+  <stop offset="5%" stop-color="#F60" />
+  <stop offset="95%" stop-color="#FF6" />
+</linearGradient>
 ```
 
 ## Overview
@@ -29,15 +29,15 @@ The following attributes are specifically supported for the linear gradient spec
 ### Example
 The folllowing file:
 ```xml
-   <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-      <defs>
-         <linearGradient id="myGradient" gradientTransform="rotate(90)">
-            <stop offset="5%"  stop-color="gold" />
-            <stop offset="95%" stop-color="red" />
-         </linearGradient>
-      </defs>
-      <circle cx="100" cy="100" r="80" fill="url('#myGradient')" />
-   </svg>
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <defs>
+      <linearGradient id="myGradient" gradientTransform="rotate(90)">
+         <stop offset="5%"  stop-color="gold" />
+         <stop offset="95%" stop-color="red" />
+      </linearGradient>
+   </defs>
+   <circle cx="100" cy="100" r="80" fill="url('#myGradient')" />
+</svg>
 ```
 Has the following result:
 
